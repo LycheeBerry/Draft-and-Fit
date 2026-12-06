@@ -70,7 +70,7 @@
       "id": "ponte-knit",
       "name": "Ponte Knit",
       "gsm": 300,
-      "thicknessMm": 1.0,
+      "thicknessMm": 1,
       "boltWidthMm": 1524,
       "physics": {
         "stretchWarp": 0.55,
@@ -110,5 +110,18 @@
         "baseColorHex": "#6B5E57"
       }
     }
-  ]
+  ],
+  "solverCalibration": {
+    "stretchComplianceRigid": 0.0001,
+    "stretchComplianceSoft": 1,
+    "bendRigidityMaxMilliNewtonMm": 200,
+    "dampingRateMaxPerS": 20,
+    "seamComplianceStart": 50,
+    "seamComplianceEnd": 1e-7,
+    "seamRampTicks": 60,
+    "collisionFriction": 0.35,
+    "collisionContactOffsetMm": 1,
+    "substepsPerTick": 20,
+    "tickRateHz": 60
+  }
 }

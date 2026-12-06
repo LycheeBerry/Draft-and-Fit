@@ -62,3 +62,19 @@ describe('fabrics.json', () => {
     expect(() => getFabricPreset('nope')).toThrow();
   });
 });
+
+describe('solverCalibration', () => {
+  it('loads and validates', async () => {
+    const { SOLVER_CALIBRATION, validateSolverCalibration } = await import('../fabrics');
+    expect(validateSolverCalibration(SOLVER_CALIBRATION)).toEqual([]);
+    expect(SOLVER_CALIBRATION.stretchComplianceRigid).toBeLessThan(
+      SOLVER_CALIBRATION.stretchComplianceSoft,
+    );
+  });
+
+  it('rejects an inverted stretch range', async () => {
+    const { SOLVER_CALIBRATION, validateSolverCalibration } = await import('../fabrics');
+    const bad = { ...SOLVER_CALIBRATION, stretchComplianceRigid: 2 };
+    expect(validateSolverCalibration(bad).length).toBeGreaterThan(0);
+  });
+});

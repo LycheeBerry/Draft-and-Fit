@@ -78,4 +78,6 @@ clutter, no emojis, no sketchbook styling.
 | `src/types/cad.ts` | core data contracts (`PatternPiece`, `SeamEdgePair`, `FabricPreset`) |
 | `src/data/fabrics.json` | fabric presets: physics and PBR parameters |
 | `src/data/fabrics.ts` | typed, validated loader for the presets |
-| `src/engine/` | headless geometry and simulation (no React, no Three.js) |
+| `src/engine/` | headless geometry and simulation (no React, no Three.js); see `src/engine/README.md` |
+| `src/engine/patternMath.ts` | arc length, seam parity, grain classification, seam allowance (`clipper2-ts`), meshing (`earcut` + CDT) |
+| `src/engine/xpbdSolver.ts` | anisotropic XPBD cloth solver; `dressForm.ts` is its collision proxy |

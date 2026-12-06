@@ -179,3 +179,34 @@ export interface FabricPreset {
   physics: FabricPhysics;
   pbrShader: FabricPbrShader;
 }
+
+/**
+ * Global mapping from the normalised [0, 1] fabric scores to physical XPBD
+ * parameters. Lives in fabrics.json next to the presets so no solver constant
+ * is hardcoded. Units: mass kg, length mm, time s, force mN, so stretch
+ * compliance is mm/mN (identical to m/N).
+ */
+export interface SolverCalibration {
+  /** Edge compliance (m/N) at a stretch score of 1. Scores map log-linearly. */
+  stretchComplianceRigid: number;
+  /** Edge compliance (m/N) at a stretch score of 0. */
+  stretchComplianceSoft: number;
+  /** Bending rigidity (mN·mm) at bendStiffness = 1. Scales linearly. */
+  bendRigidityMaxMilliNewtonMm: number;
+  /** Exponential velocity decay rate (1/s) at damping = 1. Scales linearly. */
+  dampingRateMaxPerS: number;
+  /** Seam stitch compliance (m/N) on the first tick. */
+  seamComplianceStart: number;
+  /** Seam stitch compliance (m/N) once the ramp completes. */
+  seamComplianceEnd: number;
+  /** Ticks over which stitch compliance ramps (log-linearly) start to end. */
+  seamRampTicks: number;
+  /** Coulomb friction coefficient against the dress-form proxy. */
+  collisionFriction: number;
+  /** Extra contact gap (mm) added to half the fabric thickness. */
+  collisionContactOffsetMm: number;
+  /** XPBD substeps per tick (small-steps XPBD, one iteration each). */
+  substepsPerTick: number;
+  /** Simulation ticks per second. */
+  tickRateHz: number;
+}

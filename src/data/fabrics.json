@@ -1,0 +1,114 @@
+{
+  "fabrics": [
+    {
+      "id": "silk-habotai",
+      "name": "Silk Habotai (8 momme)",
+      "gsm": 34,
+      "thicknessMm": 0.07,
+      "boltWidthMm": 1143,
+      "physics": {
+        "stretchWarp": 0.82,
+        "stretchWeft": 0.78,
+        "shearBias": 0.12,
+        "bendStiffness": 0.003,
+        "damping": 0.04
+      },
+      "pbrShader": {
+        "roughness": 0.35,
+        "sheen": 0.9,
+        "sheenRoughness": 0.25,
+        "weaveType": "plain",
+        "normalScale": 0.12,
+        "baseColorHex": "#F4EDE6"
+      }
+    },
+    {
+      "id": "quilting-cotton",
+      "name": "Quilting Cotton",
+      "gsm": 150,
+      "thicknessMm": 0.25,
+      "boltWidthMm": 1143,
+      "physics": {
+        "stretchWarp": 0.93,
+        "stretchWeft": 0.86,
+        "shearBias": 0.28,
+        "bendStiffness": 0.025,
+        "damping": 0.08
+      },
+      "pbrShader": {
+        "roughness": 0.85,
+        "sheen": 0.3,
+        "sheenRoughness": 0.8,
+        "weaveType": "plain",
+        "normalScale": 0.4,
+        "baseColorHex": "#E9DCCB"
+      }
+    },
+    {
+      "id": "denim-12oz-raw-twill",
+      "name": "12oz Raw Twill Denim",
+      "gsm": 407,
+      "thicknessMm": 0.75,
+      "boltWidthMm": 1524,
+      "physics": {
+        "stretchWarp": 0.98,
+        "stretchWeft": 0.94,
+        "shearBias": 0.45,
+        "bendStiffness": 0.14,
+        "damping": 0.15
+      },
+      "pbrShader": {
+        "roughness": 0.9,
+        "sheen": 0.2,
+        "sheenRoughness": 0.9,
+        "weaveType": "twill",
+        "normalScale": 0.9,
+        "baseColorHex": "#24324F"
+      }
+    },
+    {
+      "id": "ponte-knit",
+      "name": "Ponte Knit",
+      "gsm": 300,
+      "thicknessMm": 1.0,
+      "boltWidthMm": 1524,
+      "physics": {
+        "stretchWarp": 0.55,
+        "stretchWeft": 0.35,
+        "shearBias": 0.3,
+        "bendStiffness": 0.05,
+        "damping": 0.12
+      },
+      "pbrShader": {
+        "roughness": 0.75,
+        "sheen": 0.35,
+        "sheenRoughness": 0.6,
+        "weaveType": "knit",
+        "normalScale": 0.5,
+        "baseColorHex": "#2B2A2E"
+      }
+    },
+    {
+      "id": "wool-coating-heavy",
+      "name": "Heavy Wool Coating",
+      "gsm": 560,
+      "thicknessMm": 2.5,
+      "boltWidthMm": 1371.6,
+      "physics": {
+        "stretchWarp": 0.9,
+        "stretchWeft": 0.88,
+        "shearBias": 0.52,
+        "bendStiffness": 0.28,
+        "damping": 0.25
+      },
+      "pbrShader": {
+        "roughness": 0.95,
+        "sheen": 0.6,
+        "sheenRoughness": 0.9,
+        "weaveType": "twill",
+        "normalScale": 0.7,
+        "baseColorHex": "#6B5E57"
+      }
+    }
+  ]
+}
